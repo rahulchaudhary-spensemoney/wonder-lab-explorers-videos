@@ -3,9 +3,22 @@
   <channel>
     <title>Wonder Lab Explorers</title>
     <link>https://rahulchaudhary-spensemoney.github.io/wonder-lab-explorers-videos</link>
-    <description>science, space, how things work and amazing true fun facts for curious kids aged 9-12</description>
+    <description>personal finance, investing &amp; smart money habits</description>
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/wonder-lab-explorers-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>How Far Away Is Voyager 1? The Farthest Thing Humans Ever Built | Space for Kids</title>
+      <link>https://www.youtube.com/watch?v=F1JJYaRDeBE</link>
+      <guid isPermaLink="false">yt:F1JJYaRDeBE</guid>
+      <pubDate>Tue, 01 Dec 2026 14:54:36 +0000</pubDate>
+      <description>A radio message to Voyager One takes almost a whole day to arrive.
+
+▶ Full video: https://youtu.be/bHWmBYNGHiA
+
+#Shorts #Voyager1 #SpaceForKids #ScienceForKids #SpaceFacts #GoldenRecord #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=F1JJYaRDeBE" medium="video" duration="41" />
+      <media:thumbnail url="https://i.ytimg.com/vi/F1JJYaRDeBE/maxresdefault.jpg" />
+    </item>
     <item>
       <title>The Biggest Star Ever Found Would Swallow Saturn&#x27;s Orbit | Space for Kids</title>
       <link>https://www.youtube.com/watch?v=fTbusoN7vPE</link>
@@ -18,17 +31,6 @@
       <media:thumbnail url="https://i.ytimg.com/vi/fTbusoN7vPE/maxresdefault.jpg" />
     </item>
     <item>
-      <title>There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids</title>
-      <link>https://www.youtube.com/watch?v=k_UYBsB6DgM</link>
-      <guid isPermaLink="false">yt:k_UYBsB6DgM</guid>
-      <pubDate>Wed, 25 Nov 2026 04:58:10 +0000</pubDate>
-      <description>Your body contains real gold.
-
-#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=k_UYBsB6DgM" medium="video" duration="40" />
-      <media:thumbnail url="https://i.ytimg.com/vi/k_UYBsB6DgM/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>How Do Microwaves Heat Food? Not From the Inside Out | Science for Kids</title>
       <link>https://www.youtube.com/watch?v=XnnwYX_xcho</link>
       <guid isPermaLink="false">yt:XnnwYX_xcho</guid>
@@ -38,6 +40,17 @@
 #shorts #scienceforkids #howitworks #microwave #physics #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=XnnwYX_xcho" medium="video" duration="41" />
       <media:thumbnail url="https://i.ytimg.com/vi/XnnwYX_xcho/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids</title>
+      <link>https://www.youtube.com/watch?v=k_UYBsB6DgM</link>
+      <guid isPermaLink="false">yt:k_UYBsB6DgM</guid>
+      <pubDate>Wed, 25 Nov 2026 04:58:10 +0000</pubDate>
+      <description>Your body contains real gold.
+
+#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=k_UYBsB6DgM" medium="video" duration="40" />
+      <media:thumbnail url="https://i.ytimg.com/vi/k_UYBsB6DgM/maxresdefault.jpg" />
     </item>
     <item>
       <title>Why You Are Taller in the Morning</title>
@@ -64,7 +77,7 @@ Full video: https://youtu.be/8nPLKt1bXHg
       <media:thumbnail url="https://i.ytimg.com/vi/FCAniOVY2b8/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Space Facts for Kids: Does It Rain Diamonds on Neptune?</title>
+      <title>8 Amazing Space Facts: Saturn Could Float in a Bathtub</title>
       <link>https://www.youtube.com/watch?v=8nPLKt1bXHg</link>
       <guid isPermaLink="false">yt:8nPLKt1bXHg</guid>
       <pubDate>Thu, 19 Nov 2026 03:51:18 +0000</pubDate>
@@ -73,7 +86,7 @@ Full video: https://youtu.be/8nPLKt1bXHg
       <media:thumbnail url="https://i.ytimg.com/vi/8nPLKt1bXHg/maxresdefault.jpg" />
     </item>
     <item>
-      <title>9 Amazing Human Body Facts for Kids: Heart, Brain, Skin</title>
+      <title>Human Body Facts for Kids: 9 Amazing True Facts</title>
       <link>https://www.youtube.com/watch?v=djs4V59fAKc</link>
       <guid isPermaLink="false">yt:djs4V59fAKc</guid>
       <pubDate>Tue, 17 Nov 2026 01:58:06 +0000</pubDate>
@@ -95,17 +108,6 @@ Every fact is checked against sources such as BrainFacts (Society for Neuroscien
       <media:thumbnail url="https://i.ytimg.com/vi/djs4V59fAKc/maxresdefault.jpg" />
     </item>
     <item>
-      <title>Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids</title>
-      <link>https://www.youtube.com/watch?v=xcBBPXmQZp0</link>
-      <guid isPermaLink="false">yt:xcBBPXmQZp0</guid>
-      <pubDate>Sat, 14 Nov 2026 19:35:10 +0000</pubDate>
-      <description>Open wide in a mirror and there is a tiny punching bag hanging at the back of your throat.
-
-#shorts #scienceforkids #humanbody #funfacts #uvula #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=xcBBPXmQZp0" medium="video" duration="39" />
-      <media:thumbnail url="https://i.ytimg.com/vi/xcBBPXmQZp0/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>Shepherd Moons: Saturn’s Ring Keepers</title>
       <link>https://www.youtube.com/watch?v=63lv7ELw22c</link>
       <guid isPermaLink="false">yt:63lv7ELw22c</guid>
@@ -116,6 +118,17 @@ Full video: https://youtu.be/9xw-JZz8A3c
 #Saturn #SpaceForKids #ScienceFacts #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=63lv7ELw22c" medium="video" duration="41" />
       <media:thumbnail url="https://i.ytimg.com/vi/63lv7ELw22c/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids</title>
+      <link>https://www.youtube.com/watch?v=xcBBPXmQZp0</link>
+      <guid isPermaLink="false">yt:xcBBPXmQZp0</guid>
+      <pubDate>Sat, 14 Nov 2026 19:35:10 +0000</pubDate>
+      <description>Open wide in a mirror and there is a tiny punching bag hanging at the back of your throat.
+
+#shorts #scienceforkids #humanbody #funfacts #uvula #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=xcBBPXmQZp0" medium="video" duration="39" />
+      <media:thumbnail url="https://i.ytimg.com/vi/xcBBPXmQZp0/maxresdefault.jpg" />
     </item>
     <item>
       <title>How to Tell a Planet From a Star (No Telescope Needed)</title>
