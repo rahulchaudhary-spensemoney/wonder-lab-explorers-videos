@@ -1,6 +1,31 @@
 # Wonder Lab Explorers — Full AI Search Knowledge Index
 > personal finance, investing & smart money habits
 
+## Why Did Dinosaurs Have Feathers? Not for Flying
+Watch: https://www.youtube.com/watch?v=HrA_LC9cYzA
+Summary: Birds are living dinosaurs, and the feathers they wear started out doing jobs that had nothing to do with flying. In this animated science adventure, our explorer follows the real fossil clues: Archaeopteryx from about 150 million years ago, the fuzzy Sinosauropteryx described in 1996, the bus-length feathered giant Yutyrannus huali from about 125 million years ago, and a tiny feathered dinosaur tail trapped in 99-million-year-old amber. Then we answer the big question: why feathers? Staying warm, showing off, hiding, and only much later, flight. We also tackle the honest answer to whether T. rex had feathers.
+
+What you will learn:
+- Why scientists say birds belong to the dinosaur group Theropoda
+- What Archaeopteryx had in common with both birds and dinosaurs
+- Why a dinosaur that could not fly still had fuzz
+- How amber preserves feathers better than rock
+- The three jobs feathers did before flight existed
+
+Sources: American Museum of Natural History, Natural History Museum (London),
+  - **Birds Are Dinosaurs**: Look closely at a pigeon. Scientists at the American Museum of Natural History say birds are dinosaurs, real members of a dinosaur group called Theropoda.
+  - **Birds Are Dinosaurs**: Theropods walked on two legs with three main toes pointing forward. Now check a chicken's foot. Same plan. The dinosaurs never fully disappeared.
+  - **Birds Are Dinosaurs**: So if birds are dinosaurs, feathers must have shown up somewhere on the family tree. But where, and why? The clues are hiding in rocks.
+  - **The Old Picture**: If you have seen old dinosaur pictures, they are scaly and green, like giant lizards. For a long time, that is what scientists thought too.
+  - **The Old Picture**: The problem is, feathers are soft. Bones fossilise easily, but fluff usually rots away. Finding feathers needs very special, super-fine mud.
+  - **The First Clue**: Meet Archaeopteryx, the oldest well-known bird-like fossil. London's Natural History Museum dates it to about one hundred and fifty million years ago, in the Late Jurassic.
+  - **The First Clue**: It had wings and feathers like a bird, but also teeth, clawed fingers and a long bony tail, like a little dinosaur. A perfect in-between.
+  - **The First Clue**: For a long time Archaeopteryx was the only feathered fossil like it. People wondered, was this where feathers began? Then in nineteen ninety-six, everything changed.
+  - Source: American Museum of Natural History (AMNH) (https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/extinction/dinosaurs-survive)
+  - Source: Natural History Museum (London) (https://www.nhm.ac.uk/discover/what-were-the-first-birds-like.html)
+  - Source: Smithsonian Magazine (https://www.smithsonianmag.com/science-nature/dinosaurs-evolved-feathers-for-far-more-than-flight-180985012/)
+  - Source: University of Bristol (press release about Current Biology paper) (https://www.bristol.ac.uk/news/2016/december/dinosaur-tail-amber-.html)
+  - Source: Nature (paper: “A gigantic feathered dinosaur from the Lower Cretaceous of China (https://www.nature.com/articles/nature10906)
 ## How Far Away Is Voyager 1? The Farthest Thing Humans Ever Built | Space for Kids
 Watch: https://www.youtube.com/watch?v=F1JJYaRDeBE
 Summary: A radio message to Voyager One takes almost a whole day to arrive.
@@ -13,16 +38,16 @@ Watch: https://www.youtube.com/watch?v=fTbusoN7vPE
 Summary: Two thousand one hundred fifty Suns, side by side. That is how wide the biggest star we know might be.
 
 #shorts #spaceforkids #scienceforkids #biggeststar #astronomy #Shorts
-## How Do Microwaves Heat Food? Not From the Inside Out | Science for Kids
-Watch: https://www.youtube.com/watch?v=XnnwYX_xcho
-Summary: Microwaves do not cook food from the inside out. Here is what is really going on.
-
-#shorts #scienceforkids #howitworks #microwave #physics #Shorts
 ## There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids
 Watch: https://www.youtube.com/watch?v=k_UYBsB6DgM
 Summary: Your body contains real gold.
 
 #shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts
+## How Do Microwaves Heat Food? Not From the Inside Out | Science for Kids
+Watch: https://www.youtube.com/watch?v=XnnwYX_xcho
+Summary: Microwaves do not cook food from the inside out. Here is what is really going on.
+
+#shorts #scienceforkids #howitworks #microwave #physics #Shorts
 ## Why You Are Taller in the Morning
 Watch: https://www.youtube.com/watch?v=xQgt6eUThpo
 Summary: You are taller right now than you will be at bedtime. Really.
@@ -86,17 +111,17 @@ Summary: The gaps in Saturn’s rings aren’t empty by accident.
 
 Full video: https://youtu.be/9xw-JZz8A3c
 #Saturn #SpaceForKids #ScienceFacts #Shorts
-## Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids
-Watch: https://www.youtube.com/watch?v=xcBBPXmQZp0
-Summary: Open wide in a mirror and there is a tiny punching bag hanging at the back of your throat.
-
-#shorts #scienceforkids #humanbody #funfacts #uvula #Shorts
 ## How to Tell a Planet From a Star (No Telescope Needed)
 Watch: https://www.youtube.com/watch?v=39rNmcgkuSQ
 Summary: That bright 'star' next to the Moon isn't a star. Here's how to prove it in ten seconds.
 
 Full video: https://youtu.be/mB9TYfDhlag
 #space #venus #scienceforkids #Shorts
+## Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids
+Watch: https://www.youtube.com/watch?v=xcBBPXmQZp0
+Summary: Open wide in a mirror and there is a tiny punching bag hanging at the back of your throat.
+
+#shorts #scienceforkids #humanbody #funfacts #uvula #Shorts
 ## Venus Next to the Moon: Why It Shines So Bright
 Watch: https://www.youtube.com/watch?v=mB9TYfDhlag
 Summary: Ever seen a super-bright 'star' right next to the crescent Moon? That's the planet Venus, and in this video we count down six amazing true facts that explain why Venus is so bright. You'll learn why Venus is called the evening star (and the morning star), why its thick clouds bounce back about 77% of sunlight, why it only shows up near sunrise or sunset, and how to tell a planet from a star with just your eyes: planets don't twinkle much! We also look at how Galileo discovered that Venus has phases just like the Moon, and finish with a thought experiment: what would Earth look like from the clouds of Venus?
@@ -178,17 +203,17 @@ Sources: NASA Science (Cassini) and peer‑reviewed ring studies. Perfect for cu
   - Source: NASA Science (Translucent Arcs) (https://science.nasa.gov/resource/translucent-arcs/)
   - Source: NASA Science (Saturn: Facts) (https://science.nasa.gov/saturn/facts/)
   - Source: NASA (God of the Gap image article) (https://www.nasa.gov/image-article/god-of-gap/)
+## How Many Bones Do You Have? Kids vs Adults | Science for Kids
+Watch: https://www.youtube.com/watch?v=aBEv3vhZcxQ
+Summary: You were born with about two hundred and seventy bones, but a grown-up only has around two hundred and six.
+
+#shorts #scienceforkids #humanbody #funfacts #skeleton #Shorts
 ## Cheetah: Zero to Sixty in Under 3 Seconds
 Watch: https://www.youtube.com/watch?v=0XgOg1ksEmY
 Summary: A cat that goes zero to sixty in under three seconds—beat that!
 
 Full video: https://youtu.be/Q_XXme5FJfg
 #ScienceForKids #AnimalFacts #STEM #Shorts
-## How Many Bones Do You Have? Kids vs Adults | Science for Kids
-Watch: https://www.youtube.com/watch?v=aBEv3vhZcxQ
-Summary: You were born with about two hundred and seventy bones, but a grown-up only has around two hundred and six.
-
-#shorts #scienceforkids #humanbody #funfacts #skeleton #Shorts
 ## How Fast Do Animals Run? Cheetah, Horse, Rabbit, Snail
 Watch: https://www.youtube.com/watch?v=Q_XXme5FJfg
 Summary: From super slow to super swift—let’s stack up real animal speeds you can check! We count down from the garden snail to the record-setting racehorse and the ultimate sprinter: the cheetah.
