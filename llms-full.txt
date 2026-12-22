@@ -1,6 +1,24 @@
 # Wonder Lab Explorers — Full AI Search Knowledge Index
 > curious science, space mysteries, dinosaurs, animal superpowers & how everyday machines work
 
+## Who Invented the Touchscreen? Multi-Touch Began in 1982
+Watch: https://www.youtube.com/watch?v=ozDLzpo_UI4
+Summary: Touchscreens weren’t born in your phone. In 1965, E. A. Johnson described a capacitive “touch display” for air‑traffic control. In 1967 he published a longer account of how a finger’s electrical influence could be sensed through glass. In 1972, George S. Hurst’s patent on a resistive “electrical sensor of plane coordinates” laid out the pressure-based path used in kiosks and early PDAs. By 1982, a University of Toronto team demonstrated one of the first explicit multi‑finger, multi‑hand research tablets. The technical leap that unlocked reliable multi‑touch on thin glass is mutual capacitance: a crossed X–Y electrode grid that can disambiguate multiple simultaneous touches. And on January 9, 2007, Apple introduced a large multi‑touch smartphone interface, turning demos into daily life.
+
+In this Wonder Lab Explorers story we follow the problem—point where you look—from early light pens through Johnson’s capacitive idea, Hurst’s resistive design, Toronto’s multi‑touch research, and the m
+  - **Pattern break: not your phone**: Your phone didn’t invent the touchscreen. In nineteen sixty-five, engineers built glass you could tap to steer flights—long before apps or emojis existed.
+  - **The problem: point at the thing**: Humans point. We want to touch the thing we see, not a separate knob across the desk. But early computers weren’t built for hands.
+  - **Early try: the light pen**: First came the light pen on bulky tubes. Precise, yes—but it tethered you, tired your arm, and wasn’t a tap‑the‑glass experience for everyday use.
+  - **But there was a catch…**: Everyone wanted direct touch. But how do you detect a human finger on flat glass without pressure switches under every pixel? That’s the catch.
+  - **Enter E. A. Johnson (1965)**: At a British lab supporting air‑traffic control, E. A. Johnson proposed something radical: use electricity, not force. He described a capacitive touch display in nineteen sixty‑five.
+  - **Johnson’s 1967 follow‑up**: Two years later, Johnson published a fuller, illustrated account: how a finger near glass changes an electric field so the system knows where you touched.
+  - **Capacitive at a glance**: Your body carries a tiny electrical influence. Bring a finger near electrodes in the screen, and the measured capacitance shifts. No pressure needed.
+  - **Single touch, early limits**: Early capacitive systems were single‑touch and fussy. The electronics could detect one spot—but not two at once—and they needed very stable signals.
+  - Source: Bill Buxton (inputTimeline) (https://billbuxton.com/inputTimeline.html)
+  - Source: Bill Buxton (inputTimeline) (https://billbuxton.com/inputTimeline.html)
+  - Source: United States Patent US 3,662,105 (George S. Hurst) - USPTO / patent PDF (https://patentimages.storage.googleapis.com/ac/f3/d7/5924da6d5f91ac/US3662105.pdf)
+  - Source: Bill Buxton (Multi‑Touch overview) (https://billbuxton.com/multitouchOverview.html)
+  - Source: Patent: “Mutual capacitance measurement in a multi‑touch input device” (US 8,542 (https://patents.google.com/patent/US8542215B2/en)
 ## How Much Would You Weigh on the Sun? About Twenty Eight Times
 Watch: https://www.youtube.com/watch?v=qUeDynmQXtw
 Summary: You would weigh about twenty eight times more on the Sun.
@@ -304,16 +322,16 @@ Watch: https://www.youtube.com/watch?v=fTbusoN7vPE
 Summary: Two thousand one hundred fifty Suns, side by side. That is how wide the biggest star we know might be.
 
 #shorts #spaceforkids #scienceforkids #biggeststar #astronomy #Shorts
-## There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids
-Watch: https://www.youtube.com/watch?v=k_UYBsB6DgM
-Summary: Your body contains real gold.
-
-#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts
 ## How Do Microwaves Heat Food? Not From the Inside Out | Science for Kids
 Watch: https://www.youtube.com/watch?v=XnnwYX_xcho
 Summary: Microwaves do not cook food from the inside out. Here is what is really going on.
 
 #shorts #scienceforkids #howitworks #microwave #physics #Shorts
+## There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids
+Watch: https://www.youtube.com/watch?v=k_UYBsB6DgM
+Summary: Your body contains real gold.
+
+#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts
 ## Why You Are Taller in the Morning
 Watch: https://www.youtube.com/watch?v=xQgt6eUThpo
 Summary: You are taller right now than you will be at bedtime. Really.
@@ -371,6 +389,12 @@ Every fact is checked against sources such as BrainFacts (Society for Neuroscien
   - Source: Acibadem International (health blog; cites physiology studies) (https://acibademinternational.com/blog/morning-stretches-a-10-minute-routine-built-from-physiology-not-instagram/)
   - Source: PMC article (peer-reviewed research) (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3545766/)
   - Source: Cleveland Clinic (https://my.clevelandclinic.org/health/body/24684-taste-buds)
+## How to Tell a Planet From a Star (No Telescope Needed)
+Watch: https://www.youtube.com/watch?v=39rNmcgkuSQ
+Summary: That bright 'star' next to the Moon isn't a star. Here's how to prove it in ten seconds.
+
+Full video: https://youtu.be/mB9TYfDhlag
+#space #venus #scienceforkids #Shorts
 ## Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids
 Watch: https://www.youtube.com/watch?v=xcBBPXmQZp0
 Summary: Open wide in a mirror and there is a tiny punching bag hanging at the back of your throat.
@@ -382,12 +406,6 @@ Summary: The gaps in Saturn’s rings aren’t empty by accident.
 
 Full video: https://youtu.be/9xw-JZz8A3c
 #Saturn #SpaceForKids #ScienceFacts #Shorts
-## How to Tell a Planet From a Star (No Telescope Needed)
-Watch: https://www.youtube.com/watch?v=39rNmcgkuSQ
-Summary: That bright 'star' next to the Moon isn't a star. Here's how to prove it in ten seconds.
-
-Full video: https://youtu.be/mB9TYfDhlag
-#space #venus #scienceforkids #Shorts
 ## The Evening Star Explained: Why Venus Is So Bright
 Watch: https://www.youtube.com/watch?v=mB9TYfDhlag
 Summary: Ever seen a super-bright 'star' right next to the crescent Moon? That's the planet Venus, and in this video we count down six amazing true facts that explain why Venus is so bright. You'll learn why Venus is called the evening star (and the morning star), why its thick clouds bounce back about 77% of sunlight, why it only shows up near sunrise or sunset, and how to tell a planet from a star with just your eyes: planets don't twinkle much! We also look at how Galileo discovered that Venus has phases just like the Moon, and finish with a thought experiment: what would Earth look like from the clouds of Venus?

@@ -7,6 +7,17 @@
     <atom:link href="https://rahulchaudhary-spensemoney.github.io/wonder-lab-explorers-videos/feed.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Who Invented the Touchscreen? Multi-Touch Began in 1982</title>
+      <link>https://www.youtube.com/watch?v=ozDLzpo_UI4</link>
+      <guid isPermaLink="false">yt:ozDLzpo_UI4</guid>
+      <pubDate>Mon, 21 Dec 2026 22:44:01 +0000</pubDate>
+      <description>Touchscreens weren’t born in your phone. In 1965, E. A. Johnson described a capacitive “touch display” for air‑traffic control. In 1967 he published a longer account of how a finger’s electrical influence could be sensed through glass. In 1972, George S. Hurst’s patent on a resistive “electrical sensor of plane coordinates” laid out the pressure-based path used in kiosks and early PDAs. By 1982, a University of Toronto team demonstrated one of the first explicit multi‑finger, multi‑hand research tablets. The technical leap that unlocked reliable multi‑touch on thin glass is mutual capacitance: a crossed X–Y electrode grid that can disambiguate multiple simultaneous touches. And on January 9, 2007, Apple introduced a large multi‑touch smartphone interface, turning demos into daily life.
+
+In this Wonder Lab Explorers story we follow the problem—point where you look—from early light pens through Johnson’s capacitive idea, Hurst’s resistive design, Toronto’s multi‑touch research, and the m</description>
+      <media:content url="https://www.youtube.com/watch?v=ozDLzpo_UI4" medium="video" duration="548" />
+      <media:thumbnail url="https://i.ytimg.com/vi/ozDLzpo_UI4/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>How Much Would You Weigh on the Sun? About Twenty Eight Times</title>
       <link>https://www.youtube.com/watch?v=qUeDynmQXtw</link>
       <guid isPermaLink="false">yt:qUeDynmQXtw</guid>
@@ -400,17 +411,6 @@ Sources: American Museum of Natural History, Natural History Museum (London),</d
       <media:thumbnail url="https://i.ytimg.com/vi/fTbusoN7vPE/maxresdefault.jpg" />
     </item>
     <item>
-      <title>There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids</title>
-      <link>https://www.youtube.com/watch?v=k_UYBsB6DgM</link>
-      <guid isPermaLink="false">yt:k_UYBsB6DgM</guid>
-      <pubDate>Wed, 25 Nov 2026 04:58:10 +0000</pubDate>
-      <description>Your body contains real gold.
-
-#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=k_UYBsB6DgM" medium="video" duration="40" />
-      <media:thumbnail url="https://i.ytimg.com/vi/k_UYBsB6DgM/maxresdefault.jpg" />
-    </item>
-    <item>
       <title>How Do Microwaves Heat Food? Not From the Inside Out | Science for Kids</title>
       <link>https://www.youtube.com/watch?v=XnnwYX_xcho</link>
       <guid isPermaLink="false">yt:XnnwYX_xcho</guid>
@@ -420,6 +420,17 @@ Sources: American Museum of Natural History, Natural History Museum (London),</d
 #shorts #scienceforkids #howitworks #microwave #physics #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=XnnwYX_xcho" medium="video" duration="41" />
       <media:thumbnail url="https://i.ytimg.com/vi/XnnwYX_xcho/maxresdefault.jpg" />
+    </item>
+    <item>
+      <title>There Is Gold Inside Your Body: About 0.2 Milligrams | Science for Kids</title>
+      <link>https://www.youtube.com/watch?v=k_UYBsB6DgM</link>
+      <guid isPermaLink="false">yt:k_UYBsB6DgM</guid>
+      <pubDate>Wed, 25 Nov 2026 04:58:10 +0000</pubDate>
+      <description>Your body contains real gold.
+
+#shorts #scienceforkids #humanbody #funfacts #learnscience #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=k_UYBsB6DgM" medium="video" duration="40" />
+      <media:thumbnail url="https://i.ytimg.com/vi/k_UYBsB6DgM/maxresdefault.jpg" />
     </item>
     <item>
       <title>Why You Are Taller in the Morning</title>
@@ -477,6 +488,18 @@ Every fact is checked against sources such as BrainFacts (Society for Neuroscien
       <media:thumbnail url="https://i.ytimg.com/vi/djs4V59fAKc/maxresdefault.jpg" />
     </item>
     <item>
+      <title>How to Tell a Planet From a Star (No Telescope Needed)</title>
+      <link>https://www.youtube.com/watch?v=39rNmcgkuSQ</link>
+      <guid isPermaLink="false">yt:39rNmcgkuSQ</guid>
+      <pubDate>Sat, 14 Nov 2026 19:35:10 +0000</pubDate>
+      <description>That bright &#x27;star&#x27; next to the Moon isn&#x27;t a star. Here&#x27;s how to prove it in ten seconds.
+
+Full video: https://youtu.be/mB9TYfDhlag
+#space #venus #scienceforkids #Shorts</description>
+      <media:content url="https://www.youtube.com/watch?v=39rNmcgkuSQ" medium="video" duration="36" />
+      <media:thumbnail url="https://i.ytimg.com/vi/39rNmcgkuSQ/maxresdefault.jpg" />
+    </item>
+    <item>
       <title>Why Do We Have a Uvula? The Dangly Thing in Your Throat | Science for Kids</title>
       <link>https://www.youtube.com/watch?v=xcBBPXmQZp0</link>
       <guid isPermaLink="false">yt:xcBBPXmQZp0</guid>
@@ -498,18 +521,6 @@ Full video: https://youtu.be/9xw-JZz8A3c
 #Saturn #SpaceForKids #ScienceFacts #Shorts</description>
       <media:content url="https://www.youtube.com/watch?v=63lv7ELw22c" medium="video" duration="41" />
       <media:thumbnail url="https://i.ytimg.com/vi/63lv7ELw22c/maxresdefault.jpg" />
-    </item>
-    <item>
-      <title>How to Tell a Planet From a Star (No Telescope Needed)</title>
-      <link>https://www.youtube.com/watch?v=39rNmcgkuSQ</link>
-      <guid isPermaLink="false">yt:39rNmcgkuSQ</guid>
-      <pubDate>Sat, 14 Nov 2026 19:35:10 +0000</pubDate>
-      <description>That bright &#x27;star&#x27; next to the Moon isn&#x27;t a star. Here&#x27;s how to prove it in ten seconds.
-
-Full video: https://youtu.be/mB9TYfDhlag
-#space #venus #scienceforkids #Shorts</description>
-      <media:content url="https://www.youtube.com/watch?v=39rNmcgkuSQ" medium="video" duration="36" />
-      <media:thumbnail url="https://i.ytimg.com/vi/39rNmcgkuSQ/maxresdefault.jpg" />
     </item>
     <item>
       <title>The Evening Star Explained: Why Venus Is So Bright</title>
